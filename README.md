@@ -15,7 +15,6 @@ Coming soon!
 ## 🛒 Project Structure
 ```
 Shopping-Website
-
 ├── index.html 
 ├── books.html
 ├── book.html 
@@ -24,26 +23,22 @@ Shopping-Website
 ├── signup.html
 ├── about.html
 ├── contact.html
-
 ├── css/ 
 │ ├── style.css 
 │ ├── home.css
 │ ├── books.css 
 │ └── responsive.css 
-
 ├── js/
 │ ├── main.js 
 │ ├── books.js 
 │ ├── cart.js 
 │ └── search.js 
-
 ├── images/ 
 │ ├── logo.png
 │ ├── hero-bg.jpg
 │ └── books/ 
 │ ├── book1.jpg
 │ └── book2.jpg
-
 ├── assets/ 
 │ └── icons/
 ├── README.md 
