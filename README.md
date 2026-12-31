@@ -1,4 +1,4 @@
-﻿# 🛒 Shopping - Online Bookstore
+﻿# 🛒 Shopping - Online Bookstore is complete update after 20th january
 A modern, responsive online bookstore showcasing Indian authors and bestsellers.
 ## 🛒 Features
 - Browse and search books by category
